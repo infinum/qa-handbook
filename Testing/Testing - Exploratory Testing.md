@@ -1,4 +1,3 @@
-# Exploratory testing
 
 ### Introduction
 

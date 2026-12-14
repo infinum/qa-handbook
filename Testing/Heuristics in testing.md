@@ -2,7 +2,7 @@ Heuristics are mental shortcuts that allow an individual to make a decision, pas
 They help us process large amounts of information and make many choices with limited amounts of time. They reduce the burden of decision-making and free up limited cognitive resources. When information is missing, or an immediate decision is necessary, heuristics act as “rules of thumb” that guide behaviour down the most efficient pathway. 
 However, they can also be costly when they lead individuals to miss critical information or act on unjust biases. 
 
-There are many software testing heuristics that can help guide you in your testing processes. You probably already know about the Goldilocks heuristic (even though you might not call it that). For example, when testing data input fields, you will probably try out data entries that are too big or too small, as well as the typical entries. This is rather thoroughly covered in [another Handbook chapter](https://infinum.com/handbook/books/qa/testing/testing-forms).
+There are many software testing heuristics that can help guide you in your testing processes. You probably already know about the Goldilocks heuristic (even though you might not call it that). For example, when testing data input fields, you will probably try out data entries that are too big or too small, as well as the typical entries. This is rather thoroughly covered in [another Handbook chapter](/qa/testing/testing-forms).
 
 
 ## Cheat sheet with different heuristics

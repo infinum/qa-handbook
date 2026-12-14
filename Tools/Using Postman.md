@@ -8,7 +8,7 @@
 * When something is not testable via the frontend app
 * When you want to set up your test environment quickly
 
-Make sure to read up on [API - Basics](https://infinum.com/handbook/books/qa/knowledge/api-basics) before starting with this article.
+Make sure to read up on [API - Basics](/qa/knowledge/api-basics) before starting with this article.
 
 ## How Postman works
 

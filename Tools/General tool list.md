@@ -51,7 +51,7 @@ If you need access, talk to your team lead.
 Just right-click on any editable item on the page and insert lorems, names, numbers, currencies, payment cards, etc. Check boundaries and edge cases for exploratory testing.
 
 ### Chrome Dev Tools
-The best thing since sliced bread. Read a short tutorial [in our own Handbook](https://infinum.com/handbook/books/qa/tools/using-chrome-dev-tools).
+The best thing since sliced bread. Read a short tutorial [in our own Handbook](/qa/tools/using-chrome-dev-tools).
 
 You can use it to catch errors, measure response times, inspect elements, simulate a mobile device, and much more.
 
@@ -80,7 +80,7 @@ Both are used for examining Android's device log. Pidcat is just a fancier logca
 
 In order to use it, you will have to install the Android SDK.
 
-You can get pidcat [here](https://github.com/JakeWharton/pidcat). Find more info on using pidcat [in our own Handbook](https://infinum.com/handbook/books/qa/testing/testing-mobile#getting-nice-device-logs).
+You can get pidcat [here](https://github.com/JakeWharton/pidcat). Find more info on using pidcat [in our own Handbook](/qa/testing/testing-mobile#getting-nice-device-logs).
 
 Use pidcat on debug builds in order to get fetch stack traces and network traffic, among other things.
 

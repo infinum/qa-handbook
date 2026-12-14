@@ -58,6 +58,6 @@ In essence, cloud providers take on a significant portion of delivery and mainte
 
 It allows the businesses to focus more on their core functions without the added hassle of managing server infrastructure.
 
-# Try it out!
+## Try it out!
 
 Most popular cloud providers like Google Cloud, AWS, and MS Azure have a free tier of their cloud solutions. You can create an account and pretty quickly deploy your own server to see how it looks like for your everyday DevOps engineer.
